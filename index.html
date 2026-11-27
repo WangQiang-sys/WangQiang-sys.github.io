@@ -133,6 +133,25 @@ a {
 a:hover {
     text-decoration: underline;
 }
+   details {
+    margin: 8px 0 16px 0;
+}
+
+summary {
+    font-size: 1.05rem;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 6px 0;
+    color: #007bff;
+}
+
+summary:hover {
+    text-decoration: underline;
+}
+
+details[open] summary {
+    margin-bottom: 6px;
+}
 
 /* =====================
    小屏适配（手机/窄窗口）
@@ -181,21 +200,36 @@ a:hover {
 <h1>Table of Contents</h1>
 
 <h2>Chapter 1: 网站大全</h2>
+
+<details>
+<summary>1.1 实验课与核数据</summary>
 <ul>
     <li>1. <a href="https://zhihuanli.github.io/Experimental-Data-Analysis-Course/" target="_blank">李志焕实验课</a></li>
     <li>2. <a href="https://wuhongyi.cn/PKUXIADAQ/" target="_blank">XIA获取使用手册</a></li>
     <li>3. <a href="https://www-nds.iaea.org/" target="_blank">IAEA官网</a></li>
     <li>4. <a href="https://1936jy.mh.chaoxing.com/page/114506/show" target="_blank">中国原子能科学研究院图书馆</a></li>
     <li>5. <a href="https://wwwndc.jaea.go.jp/NuC/" target="_blank">Tables of Nuclear Data</a></li>
-    <li>6. <a href="https://seafile.seaman.cloud/" target="_blank">NAP_seafile</a></li>
-    <li>7. <a href="https://sci.justscience.cn/" target="_blank">justscience</a></li>
-    <li>8. <a href="https://overleaf.seaman.cloud/project" target="_blank">NAP_overleaf</a></li>
-    <li>9. <a href="https://co2.cnki.net/Main.html?dp=bttc&r=1795153820489" target="_blank">毕业生论文管理系统</a></li>
-    <li>10. <a href="https://app.researchrabbit.ai/search/36098408-f9ba-4c94-9cc1-d7d24befd4a0/0" target="_blank">Researchrabbit</a></li>
-    <li>11. <a href="https://consensus.app/" target="_blank">Consensus</a></li>
-    <li>12. <a href="https://www.semanticscholar.org/" target="_blank">Semanticscholar</a></li>
-  
 </ul>
+</details>
+
+<details>
+<summary>1.2 文献检索与学术工具</summary>
+<ul>
+    <li>1. <a href="https://sci.justscience.cn/" target="_blank">justscience</a></li>
+    <li>2. <a href="https://app.researchrabbit.ai/search/36098408-f9ba-4c94-9cc1-d7d24befd4a0/0" target="_blank">Researchrabbit</a></li>
+    <li>3. <a href="https://consensus.app/" target="_blank">Consensus</a></li>
+    <li>4. <a href="https://www.semanticscholar.org/" target="_blank">Semanticscholar</a></li>
+</ul>
+</details>
+
+<details>
+<summary>1.3 协作与写作平台</summary>
+<ul>
+    <li>1. <a href="https://seafile.seaman.cloud/" target="_blank">NAP_seafile</a></li>
+    <li>2. <a href="https://overleaf.seaman.cloud/project" target="_blank">NAP_overleaf</a></li>
+    <li>3. <a href="https://co2.cnki.net/Main.html?dp=bttc&r=1795153820489" target="_blank">毕业生论文管理系统</a></li>
+</ul>
+</details>
 
    <h2>Chapter 2: WSL安装程序</h2>
 <ul>
